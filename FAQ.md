@@ -24,8 +24,8 @@ Not yet. It's on the list ([#98](https://github.com/gonzalo-araoz/SV3DS-releases
 3DS comes first. It's a big job, so it comes after the current bugs and the missing content.
 
 ### Will there be multiplayer?
-Maybe later, and only local (two consoles next to each other, no online play). It comes after the base game and 1.6
-are complete; it's weeks of work and the memory of the original 3DS is tight.
+Yes, local co-op since v0.1.214: up to four farmers, each on their own 3DS next to each other (Co-op on the title
+screen, then Host or Join). There's no online play.
 
 ### Does it work with mods?
 Texture mods can work: replace images in your `Content` folder before converting. Mods that add code, items, maps or
