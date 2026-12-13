@@ -26,6 +26,15 @@ Not yet. It's on the list ([#98](https://github.com/gonzalo-araoz/SV3DS-releases
 ### Will there be multiplayer?
 Yes, local co-op since v0.1.214: up to four farmers, each on their own 3DS next to each other (Co-op on the title
 screen, then Host or Join). There's no online play.
+- Every console needs the same version of the port, and wireless turned on.
+- The host's farm needs a cabin for each farmhand: buy one from Robin (it's built at once). Don't mix it up with the
+  other cabins on the map.
+- If something goes wrong, open an issue with coop.log and coop_lost.log from the sdv3ds folder of both SD cards.
+
+### Can I save in the middle of the day?
+Yes. Quitting in the middle of the day (Options > Quit game, or closing from the HOME Menu) keeps the day as it is. In
+Load, the farm shows "Backup:"; press Y to pick up from there, once, as in the mobile versions. The night's save works as
+always. There's no backup during scenes, festivals or the night.
 
 ### Does it work with mods?
 Texture mods can work: replace images in your `Content` folder before converting. Mods that add code, items, maps or
@@ -72,8 +81,17 @@ Todavía no. Está en la lista ([#98](https://github.com/gonzalo-araoz/SV3DS-rel
 partida de PC a la 3DS. Es un trabajo grande, así que viene después de los bugs actuales y del contenido que falta.
 
 ### ¿Va a tener multijugador?
-Quizás más adelante, y sólo local (dos consolas una al lado de la otra, sin online). Viene después de completar el juego
-base y la 1.6; son semanas de trabajo y la memoria de la 3DS original es justa.
+Sí, cooperativo local desde la v0.1.214: hasta cuatro granjeros, cada uno en su 3DS una al lado de la otra (Cooperativo
+en la pantalla de título, después Anfitrión o Unirse). No hay juego en línea.
+- Todas las consolas necesitan la misma versión del port y la conexión inalámbrica encendida.
+- La granja del anfitrión necesita una cabaña por cada granjero invitado: se compra a Robin (se construye al instante).
+  No hay que confundirla con las otras cabañas del mapa.
+- Si algo falla, abrí un issue con coop.log y coop_lost.log de la carpeta sdv3ds de las dos SD.
+
+### ¿Puedo guardar en medio del día?
+Sí. Al salir en medio del día (Opciones > Salir del juego, o cerrando desde el menú HOME) el día queda como estaba. En
+Cargar, la granja muestra "Respaldo:"; con Y seguís desde ahí, una vez, como en las versiones de celular. El guardado de
+la noche funciona como siempre. No hay respaldo durante escenas, festivales ni la noche.
 
 ### ¿Funciona con mods?
 Los mods de texturas pueden funcionar: reemplazá imágenes en tu carpeta `Content` antes de convertir. Los que agregan
