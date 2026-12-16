@@ -185,6 +185,7 @@ because the DSP is emulated.
 | Button | What it does |
 |---|---|
 | D-Pad / Circle Pad | walk in 8 directions (hold B to walk slowly; can be swapped in Options) |
+| C-Stick (New 3DS) | turn to face a way without taking a step (to place things in tight spots); aims the slingshot |
 | Y | use the tool, weapon or rod; plant; eat. Hold Y to charge upgraded hoes and watering cans |
 | A | action: talk, give gifts, doors, harvest, pick up, ship, sleep, counters, ladders, hook a fish. Hold A to keep harvesting or sowing along a row. With a weapon and nothing in front, its special move (sword: block, dagger: quick stabs, club: slam), as the original's |
 | L / R | pick the toolbar item (the first row of the backpack); in the menu, go through its tabs |
